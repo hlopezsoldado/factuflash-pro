@@ -1,0 +1,9 @@
+﻿{
+  "name": "FactuFlash PRO",
+  "short_name": "FactuFlash",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#4f46e5",
+  "description": "Sistema Full-Stack de Gestión, Presupuestos y Facturación"
+}
